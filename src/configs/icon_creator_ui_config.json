@@ -1,0 +1,26 @@
+{
+  "app": {
+    "title": "Icon Creator",
+    "logo": "static/cover.png",
+    "size": [540, 700],
+    "accent": "#CDEBF0",
+    "accent_hover": "#BEE0E8"
+  },
+  "params": [
+    {
+      "name": "image_path",
+      "type": "file",
+      "label": "Select Source Image",
+      "required": true
+    },
+    {
+      "name": "output_folder",
+      "type": "folder",
+      "label": "Select Output Folder",
+      "required": true
+    }
+  ],
+  "run": {
+    "label": "Create Icons"
+  }
+}
